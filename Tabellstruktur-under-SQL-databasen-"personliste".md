@@ -1,6 +1,6 @@
 # Velkommen til wiki for "Oppdatert-personaldata"!
 
-Jeg vil gi en oversikt over tabellstrukturen under SQL databasen som heter personliste. Databasen inneholder 4 tabeller som vi bruker aktivt i dette prosjektet. Her ligger all personalia informasjon lagret!
+Jeg vil gi en oversikt over tabellstrukturen under SQL databasen som heter **personliste**. Databasen inneholder 4 tabeller som vi bruker aktivt i dette prosjektet. Her ligger all personalia informasjon lagret!
 
 De fire tabellene er opprettet med følgende kolonner og datatyper:
 ![](http://vedlegg.uib.no/?id=870171dfbfd7bae7f69229c21baad6ea)
